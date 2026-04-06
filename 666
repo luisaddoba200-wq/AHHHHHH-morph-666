@@ -1,7 +1,7 @@
 return function(n)
 	local IS = game:GetService("InsertService")
 	local PL = game:GetService("Players")
-	local ID = 104881891668435 
+	local ID = 107025581890559 
 
 	-- IDs Actualizados
 	local IDLE_ID = "rbxassetid://96902072480272"
